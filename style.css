@@ -1,0 +1,1 @@
+body{font-family:Arial;margin:0;background:linear-gradient(135deg,#6C63FF,#8B5CF6);color:#fff;transition:.3s}header{display:flex;justify-content:space-between;padding:20px;background:#0003;position:sticky;top:0}.hero{text-align:center;padding:40px}.av{width:180px;height:180px;border-radius:50%;border:5px solid #fff}body.light{background:#f5f5f5;color:#222}button{padding:8px 12px}
